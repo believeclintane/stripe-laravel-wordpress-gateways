@@ -1,0 +1,13 @@
+{
+  "name": "w-stripe-gateway",
+  "description": "Custom Stripe Checkout + Webhook plugin for WordPress.",
+  "type": "wordpress-plugin",
+  "require": {
+    "stripe/stripe-php": "^14.0"
+  },
+  "autoload": {
+    "classmap": [
+      "includes/"
+    ]
+  }
+}
